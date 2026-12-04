@@ -1,5 +1,5 @@
 Package: shadhin
-Version: 5.3
+Version: 5.4
 Architecture: all
 Maintainer: Developer Shadhin
 Depends: python, ffmpeg, curl
@@ -11,7 +11,7 @@ Description: Shadhin Ultra Downloader - video/audio/image downloader for Termux
  Colorful animated CLI tool to download video, audio, images and
  galleries using yt-dlp and gallery-dl, with Telegram-based user
  verification and daily usage limits.
-Filename: debs/shadhin_5.3_all.deb
-Size: 10904
-SHA256: d37407261c7429021aaf1b7028a2c2f93f48291de2f36e0d8201607040481dd2
+Filename: debs/shadhin_5.4_all.deb
+Size: 16920
+SHA256: 6350533eab3db604eaf1d2bf5f7372d498e1fed35df2ab89091a0dd1c52e7cde
 
